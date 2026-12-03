@@ -1,6 +1,6 @@
 # Credits
 
-The character parts in `models/` (body, head, hair, beard, clothes, shoes, accessories) were generated on Higgsfield (Tripo H3.1).
+The character parts in `models/` (head, hair, beard, clothes, shoes, accessories) were generated on Higgsfield (Tripo H3.1).
 
 The props in `models/props/` come from free 3D libraries:
 

@@ -2,7 +2,7 @@
 
 ![Character turnaround](references/outfit/v2_sheetA_turnaround.png)
 
-A skinny South Asian guy. His body, head, hair, beard, each clothing layer and his shoes are separate 3D models (GLB), so each part can be swapped, refit or rigged on its own.
+A skinny South Asian guy. His head, hair, beard, each clothing layer and his shoes are separate 3D models (GLB), so each part can be swapped, refit or rigged on its own.
 
 ## Layout
 
@@ -11,7 +11,6 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 | `references/base/` | Base body image plus front/back/left/right views of the body and head |
 | `references/outfit/` | Character sheets the outfit comes from (turnaround, poses, head angles, details) |
 | `references/parts/` | Four-view sheet per part (front, back, left, right) used to generate that part |
-| `models/body/` | Full body in boxers, A-pose |
 | `models/head/` | Head (face) as a separate high-detail model |
 | `models/hair/` | Curly hair |
 | `models/beard/` | Full short beard |
@@ -60,7 +59,7 @@ Every model was generated on Higgsfield with **Tripo H3.1** at detailed geometry
 - **Vest, trousers, boxers, beard, belt, bracelet:** a single front image each.
 - **Part references:** four-view sheets made with Seedream 5.5 from the outfit sheets (`references/parts/*_sheet.png`).
 
-The parts are **not fitted to the body yet**. Each GLB comes out at its own scale, about 1 unit tall, facing +X. Fitting and rigging are left for the 3D artist.
+The body model was removed on Dec 4. The parts are **not fitted together**. Each GLB comes out at its own scale, about 1 unit tall, facing +X. Fitting and rigging are left for the 3D artist.
 
 Known issues:
 - The beard is longer than the "short beard" on the sheet and is a front-facing shell.
