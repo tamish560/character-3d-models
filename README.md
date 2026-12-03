@@ -23,7 +23,7 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 | `models/shoes/` | Paint-splattered white canvas sneaker (left; mirror for right) |
 | `models/accessories/` | Red thread bracelet |
 | `models/props/record/` | Record and sleeve, with a swappable cover and labels |
-| `models/props/notebook/` | Spiral notepad |
+| `models/props/notebook/` | Kraft spiral sketchbook (`sketchbook_kraft.glb`) and a white spiral notepad |
 | `models/props/stationery/` | 3 pens, 4 pencils, eraser, pencil cup (one file each, plus the full set) |
 | `renders/` | `parts_board.jpg` (every character part) and `props_board.jpg` (every prop) |
 | `scripts/preview.py` | Renders preview images of any GLB or glTF (Blender) |
@@ -37,7 +37,7 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 
 ![Props: record, sleeve, notepad, pens and pencils](renders/props_board.jpg)
 
-The props come from free libraries, not Higgsfield. Sources and licenses are in [CREDITS.md](CREDITS.md). The record and notepad are CC-BY, so credit the authors wherever they appear.
+The kraft sketchbook was generated on Higgsfield (Tripo H3.1, detailed) from a clean picture made with Seedream 5.5 from the reference photo (`references/props/sketchbook_clean.png`). The other props come from free libraries. Sources and licenses are in [CREDITS.md](CREDITS.md). The record and notepad are CC-BY, so credit the authors wherever they appear.
 
 ### Changing the cover for a song
 
@@ -67,6 +67,6 @@ Known issues:
 - The belt is a straight strap, not a closed loop.
 - The bracelet is flat.
 - Only the left sneaker exists; mirror it for the right foot.
-- The spiral notepad has white pages and no kraft cover, unlike the sketchbook in the reference.
+- The kraft sketchbook is one solid mesh: it can't be opened, and its covers flare slightly apart at the bottom. Like the character parts, it is about 1 unit tall and faces +X.
 
 Large files (`.glb`, images) are stored with Git LFS. Run `git lfs install` before cloning.
