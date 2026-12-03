@@ -18,17 +18,26 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 | `models/clothes/trousers/` | Black pleated wide-leg trousers (layer 2) |
 | `models/clothes/belt/` | Black belt with silver buckle (layer 3) |
 | `models/clothes/shirt/` | Open pinstripe overshirt, rolled sleeves (layer 3) |
-| `models/shoes/` | Paint-splattered white canvas sneakers (left + mirrored right) |
+| `models/shoes/` | Paint-splattered white canvas sneaker (left; mirror for right) |
 | `models/accessories/` | Red thread bracelet |
-| `assembled/` | All parts fitted on the body in one `.blend` and `.glb` |
-| `renders/` | Turnaround and parts boards |
-| `scripts/` | Blender scripts that fit and assemble the parts |
+| `renders/` | `parts_board.jpg`: front, back and 3/4 view of every model |
+| `scripts/preview.py` | Renders preview images of any GLB (Blender) |
 
 ## How the parts were made
 
-- **Body and head:** Hunyuan3D v3 multiview (4 views each), from `references/base/`.
-- **Every other part:** a four-view sheet made with Seedream 5.5 from the outfit sheets, cut into four views, then Hunyuan3D v3 multiview.
-- **Bracelet:** built in Blender by script.
-- **Assembly:** each part is scaled and placed on the body in Blender (`scripts/assemble.py`).
+Every model was generated on Higgsfield with **Tripo H3.1** at detailed geometry and detailed texture (PBR).
 
-Large files (`.glb`, `.blend`, images) are stored with Git LFS. Run `git lfs install` before cloning.
+- **Body and head:** multiview from the 4 views in `references/base/`.
+- **Hair, shirt, sneaker:** multiview from 3–4 views in `references/parts/views/`.
+- **Vest, trousers, boxers, beard, belt, bracelet:** a single front image each.
+- **Part references:** four-view sheets made with Seedream 5.5 from the outfit sheets (`references/parts/*_sheet.png`).
+
+The parts are **not fitted to the body yet**. Each GLB comes out at its own scale, about 1 unit tall, facing +X. Fitting and rigging are left for the 3D artist.
+
+Known issues:
+- The beard is longer than the "short beard" on the sheet and is a front-facing shell.
+- The belt is a straight strap, not a closed loop.
+- The bracelet is flat.
+- Only the left sneaker exists; mirror it for the right foot.
+
+Large files (`.glb`, images) are stored with Git LFS. Run `git lfs install` before cloning.
