@@ -1,5 +1,7 @@
 # Character 3D models
 
+![Character turnaround](references/outfit/v2_sheetA_turnaround.png)
+
 A skinny South Asian guy. His body, head, hair, beard, each clothing layer and his shoes are separate 3D models (GLB), so each part can be swapped, refit or rigged on its own.
 
 ## Layout
@@ -22,6 +24,10 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 | `models/accessories/` | Red thread bracelet |
 | `renders/` | `parts_board.jpg`: front, back and 3/4 view of every model |
 | `scripts/preview.py` | Renders preview images of any GLB (Blender) |
+
+## Parts
+
+![All parts: front, back and 3/4](renders/parts_board.jpg)
 
 ## How the parts were made
 
