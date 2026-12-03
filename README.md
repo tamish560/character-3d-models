@@ -22,12 +22,34 @@ A skinny South Asian guy. His body, head, hair, beard, each clothing layer and h
 | `models/clothes/shirt/` | Open pinstripe overshirt, rolled sleeves (layer 3) |
 | `models/shoes/` | Paint-splattered white canvas sneaker (left; mirror for right) |
 | `models/accessories/` | Red thread bracelet |
-| `renders/` | `parts_board.jpg`: front, back and 3/4 view of every model |
-| `scripts/preview.py` | Renders preview images of any GLB (Blender) |
+| `models/props/record/` | Record and sleeve, with a swappable cover and labels |
+| `models/props/notebook/` | Spiral notepad |
+| `models/props/stationery/` | 3 pens, 4 pencils, eraser, pencil cup (one file each, plus the full set) |
+| `renders/` | `parts_board.jpg` (every character part) and `props_board.jpg` (every prop) |
+| `scripts/preview.py` | Renders preview images of any GLB or glTF (Blender) |
+| `scripts/make_cover.py` | Puts new artwork on the record sleeve |
 
 ## Parts
 
 ![All parts: front, back and 3/4](renders/parts_board.jpg)
+
+## Props
+
+![Props: record, sleeve, notepad, pens and pencils](renders/props_board.jpg)
+
+The props come from free libraries, not Higgsfield. Sources and licenses are in [CREDITS.md](CREDITS.md). The record and notepad are CC-BY, so credit the authors wherever they appear.
+
+### Changing the cover for a song
+
+The sleeve is saved as glTF with its images as separate files, so a cover is one image swap. With square artwork for the front (and optionally the back):
+
+```bash
+blender -b -P scripts/make_cover.py -- front.png back.png
+```
+
+This writes `models/props/record/textures/cover_art.png`. Re-open `record_sleeve.gltf` and the new cover is on it. Leave out `back.png` to use the front on both sides. The record's labels are `textures/label_a.png` and `label_b.png`; replace those with square label art (no script needed).
+
+Keep one copy of the `record/` folder per song if several covers need to exist at once.
 
 ## How the parts were made
 
@@ -45,5 +67,6 @@ Known issues:
 - The belt is a straight strap, not a closed loop.
 - The bracelet is flat.
 - Only the left sneaker exists; mirror it for the right foot.
+- The spiral notepad has white pages and no kraft cover, unlike the sketchbook in the reference.
 
 Large files (`.glb`, images) are stored with Git LFS. Run `git lfs install` before cloning.

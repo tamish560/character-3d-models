@@ -40,7 +40,8 @@ cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.ob
 cam.data.type = 'ORTHO'; cam.data.ortho_scale = size
 D = size * 3
 dirs = {'front': Vector((0, -1, 0)), 'back': Vector((0, 1, 0)), 'left': Vector((-1, 0, 0)), 'right': Vector((1, 0, 0)),
-        'q': Vector((-0.7, -0.7, 0)).normalized()}
+        'q': Vector((-0.7, -0.7, 0)).normalized(), 'top': Vector((0, 0.001, 1)).normalized(),
+        'qt': Vector((-0.6, -0.6, 0.55)).normalized(), 'under': Vector((0, 0.001, -1)).normalized()}
 for v in views:
     d = dirs[v]; cam.location = ctr + d * D
     cam.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler()
