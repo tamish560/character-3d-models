@@ -1,19 +1,15 @@
 # Character 3D models
 
-![Character turnaround](references/outfit/v2_sheetA_turnaround.png)
+![Props board](renders/props_board.jpg)
 
-A skinny South Asian guy. His head, hair, beard, each clothing layer and his shoes are separate 3D models (GLB), so each part can be swapped, refit or rigged on its own.
+Approved accessories, clothing and props as separate 3D models (GLB). The character model itself (body, head, hair, beard) was rejected and removed on Dec 4–5, 2026; it is still in the git history if ever needed.
 
 ## Layout
 
 | Folder | What |
 |---|---|
-| `references/base/` | Base body image plus front/back/left/right views of the body and head |
-| `references/outfit/` | Character sheets the outfit comes from (turnaround, poses, head angles, details) |
+| `references/outfit/` | Character sheets the outfit comes from (turnaround, poses, details) |
 | `references/parts/` | Four-view sheet per part (front, back, left, right) used to generate that part |
-| `models/head/` | Head (face) as a separate high-detail model |
-| `models/hair/` | Curly hair |
-| `models/beard/` | Full short beard |
 | `models/clothes/vest/` | White ribbed tank vest (layer 1) |
 | `models/clothes/boxers/` | Black boxer briefs (layer 1) |
 | `models/clothes/trousers/` | Black pleated wide-leg trousers (layer 2) |
@@ -24,7 +20,7 @@ A skinny South Asian guy. His head, hair, beard, each clothing layer and his sho
 | `models/props/record/` | Record and sleeve, with a swappable cover and labels |
 | `models/props/notebook/` | Kraft spiral sketchbook (`sketchbook_kraft.glb`) and a white spiral notepad |
 | `models/props/stationery/` | 3 pens, 4 pencils, eraser, pencil cup (one file each, plus the full set) |
-| `renders/` | `parts_board.jpg` (every character part) and `props_board.jpg` (every prop) |
+| `renders/` | `parts_board.jpg` (parts, made before the model was dropped) and `props_board.jpg` (every prop) |
 | `scripts/preview.py` | Renders preview images of any GLB or glTF (Blender) |
 | `scripts/make_cover.py` | Puts new artwork on the record sleeve |
 
